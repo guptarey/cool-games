@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Arcade - Unblocked Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Open Arcade</div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search games...">
+        </div>
+    </header>
+
+    <main>
+        <div class="games-grid" id="games-grid">
+            <!-- Game cards will load here via script.js -->
+        </div>
+    </main>
+
+    <!-- Play Game Modal Overlay -->
+    <div id="game-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Game Title</h2>
+                <button id="fullscreen-btn" class="fullscreen-btn">Play Fullscreen</button>
+            </div>
+            <div class="iframe-container" id="iframe-container">
+                <!-- Iframe dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
